@@ -1,0 +1,18 @@
+# NetBeans özgü dosyalar
+/nbproject/private/
+/nbproject/private.properties
+/nbproject/private.xml
+/nbproject/project.properties
+/nbbuild/
+/nbdist/
+/build/
+/dist/
+/nb-configuration.xml
+
+# Derlenmiş Java dosyaları
+*.class
+
+# Diğer
+*.jar
+*.war
+*.ear
