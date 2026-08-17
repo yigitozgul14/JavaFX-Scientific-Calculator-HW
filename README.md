@@ -46,4 +46,3 @@ java --module-path "<PATH_TO_FX>/lib" --add-modules javafx.controls,javafx.fxml 
 ## Notes
 
 - This repository currently contains UI layout and project source files.
-- If you want, we can add screenshots and a release section to improve the GitHub page further.
